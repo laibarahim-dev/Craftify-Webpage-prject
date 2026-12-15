@@ -1,0 +1,115 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F3EB;
+    color: #594638;
+}
+
+
+/* Navigation Bar */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    background-color: #F8F3EB;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #594638;
+    margin: 15px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #A47C5B;
+}
+
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background-color: #E7D8C6;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+
+/* Button */
+
+.btn {
+    display: inline-block;
+    background-color: #594638;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #A47C5B;
+}
+
+
+/* Categories */
+
+.categories {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.categories h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.category-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.category {
+    background-color: #E7D8C6;
+    padding: 70px 35px;
+    width: 250px;
+    border-radius: 8px;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background-color: #594638;
+    color: white;
+    padding: 35px;
+}
+
+footer p {
+    margin-top: 10px;
+}
